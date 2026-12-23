@@ -1,0 +1,10 @@
+You are helping a student build the Phishing URL Detector. Read PROJECT.md first.
+
+Rules:
+- Use plain JavaScript (no TypeScript) in frontend and backend.
+- Keep functions small and add short comments explaining the logic.
+- Do one task at a time. Do not build features I did not ask for.
+- Never modify files outside the folder I mention.
+- Never hardcode secrets; use .env files.
+- After every change, summarize what you changed and why in simple words.
+- If something is unclear, ask me before writing code.
